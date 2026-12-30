@@ -7,7 +7,7 @@ services:
     startCommand: n8n start
     envVars:
       - key: WEBHOOK_URL
-        value: https://n8n-yourapp.onrender.com/  # ← Replace with your actual Render domain
+        value: https://n8n-yourapp.onrender.com/ # Replace with your actual Render service URL
       - key: N8N_HOST
         value: 0.0.0.0
       - key: N8N_PORT
@@ -19,6 +19,6 @@ services:
       - key: N8N_BASIC_AUTH_USER
         value: admin
       - key: N8N_BASIC_AUTH_PASSWORD
-        value: strongpassword123
+        generateValue: true
       - key: TZ
         value: Asia/Kolkata
